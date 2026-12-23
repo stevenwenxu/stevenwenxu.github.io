@@ -19,12 +19,13 @@
 # in the templates via {{ site.myvariable }}.
 
 title: Steven's Blog
-email: steven.xu13@gmail.com
+author:
+  email: steven.xu13@gmail.com
 baseurl: "" # the subpath of your site, e.g. /blog
 url: "https://stevenwenxu.github.io" # the base hostname & protocol for your site, e.g. http://example.com
 permalink: none
 
-remote_theme: jekyll/minima@6b9b78dad3e5c9f733c901e10287465735b36169 # committed on Oct 2, 2024
+remote_theme: jekyll/minima@4de322363fca5927e6f4012cb94f6dad69ab5e6c
 
 plugins:
   - jekyll-feed
@@ -39,7 +40,7 @@ disqus:
 minima:
   skin: auto
   social_links:
-    - { platform: github,  user_url: "https://github.com/stevenwenxu" }
-    - { platform: linkedin, user_url: "https://www.linkedin.com/in/stevenwx" }
-    - { platform: instagram, user_url: "https://www.instagram.com/__steven_xu__" }
-    - { platform: youtube, user_url: "https://www.youtube.com/@stevenxu576" }
+    - { title: GitHub, icon: github, url: "https://github.com/stevenwenxu" }
+    - { title: LinkedIn, icon: linkedin, url: "https://www.linkedin.com/in/stevenwx" }
+    - { title: Instagram, icon: instagram, url: "https://www.instagram.com/__steven_xu__" }
+    - { title: YouTube, icon: youtube, url: "https://www.youtube.com/@stevenxu576" }
