@@ -19,11 +19,8 @@
 # in the templates via {{ site.myvariable }}.
 
 title: Steven's Blog
-author:
-  email: steven.xu13@gmail.com
-baseurl: "" # the subpath of your site, e.g. /blog
 url: "https://stevenwenxu.github.io" # the base hostname & protocol for your site, e.g. http://example.com
-permalink: none
+permalink: /:categories/:title
 
 remote_theme: jekyll/minima@4de322363fca5927e6f4012cb94f6dad69ab5e6c
 
@@ -31,6 +28,11 @@ plugins:
   - jekyll-feed
   - jekyll-redirect-from
   - jekyll-remote-theme
+  - jekyll-seo-tag
+
+sass:
+  quiet_deps: true
+  silence_deprecations: [import]
 
 google_analytics: G-C23HEKH7XD
 
@@ -39,6 +41,7 @@ disqus:
 
 minima:
   skin: auto
+  hide_site_feed_link: true
   social_links:
     - { title: GitHub, icon: github, url: "https://github.com/stevenwenxu" }
     - { title: LinkedIn, icon: linkedin, url: "https://www.linkedin.com/in/stevenwx" }
