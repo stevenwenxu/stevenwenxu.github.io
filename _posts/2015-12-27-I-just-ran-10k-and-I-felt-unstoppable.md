@@ -64,7 +64,7 @@ She may or may not be right, but I've never tried running without music. I guess
 
 It's simply nicer to listen to your feet stepping on the ground. In the Laurier trail I could also listen to birds and leaves when the wind blows. I recommend a book that my parents recommended to me before, which I did not bother reading until now. I'll probably write another blog about this book, but if you're interested in running, you should read it.
 
-![What I Talk About When I Talk About Running: A Memoir](/assets/book.jpg)
+![What I Talk About When I Talk About Running: A Memoir](/assets/posts/2015/book.jpg)
 
 Some discussions on running and music that I find interesting to read:
 

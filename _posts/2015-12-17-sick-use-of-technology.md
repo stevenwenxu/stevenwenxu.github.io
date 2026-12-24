@@ -9,7 +9,7 @@ published: True
 
 So my abandoned email address was recently spammed with a lot of "invoices" that I did not pay. 
 
-![invoices](/assets/invoices.png)
+![invoices](/assets/posts/2015/invoices.png)
 
 Each "invoice" is a JavaScript file that looks like this:
 
