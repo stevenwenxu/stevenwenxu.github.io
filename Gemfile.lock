@@ -40,6 +40,7 @@ GEM
       webrick (~> 1.7)
     jekyll-feed (0.18.0)
       jekyll (>= 3.7, < 5.0)
+    jekyll-paginate (1.1.0)
     jekyll-redirect-from (0.17.0)
       jekyll (>= 3.3, < 5.0)
     jekyll-remote-theme (0.6.3)
@@ -94,6 +95,7 @@ DEPENDENCIES
   http_parser.rb (~> 0.6.0)
   jekyll (~> 4.4)
   jekyll-feed
+  jekyll-paginate
   jekyll-redirect-from
   jekyll-remote-theme
   jekyll-seo-tag

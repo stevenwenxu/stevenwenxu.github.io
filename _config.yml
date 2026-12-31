@@ -29,6 +29,10 @@ plugins:
   - jekyll-redirect-from
   - jekyll-remote-theme
   - jekyll-seo-tag
+  - jekyll-paginate
+
+paginate: 10
+paginate_path: '/page/:num/'
 
 sass:
   quiet_deps: true
